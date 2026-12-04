@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matthew and Mark extras, Morning Star edition | Pen in Hand Bible</title><meta name="description" content="Free printable pages, a marked-up sample, a group leader's guide and maps for Pen in Hand Bible Book 18, Matthew and Mark.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Lora:wght@400;600&display=swap">
+<link rel="stylesheet" href="../../site.css"></head><body><div class="wrap">
+<div class="ey">Pen in Hand Bible &bull; Book 18 &bull; Morning Star edition, large print</div>
+<h1>Matthew and Mark extras</h1>
+<p class="lead">Thank you for studying with a pen in hand. Your free printables come by email. Sign up below, and they'll be in your inbox in a few minutes.</p>
+<div class="card"><ul class="gifts">
+<li><b>Printable Bible pages</b>Every page of Matthew and Mark as large print pages, letter size, with the same page and line numbers as your book. Each book's title page and Color and Symbol Key are included. Print single-sided and practice on paper first.</li>
+<li><b>A full-color marked-up sample</b>Five finished pages from 2 Thessalonians, so you can see what a marked page can look like.</li>
+<li><b>Pen in Hand Group Leader's Guide</b>How to lead an inductive Bible study and write questions your group will want to answer.</li>
+<li><b>Full-color maps</b>The land in Jesus' time, Matthew 2, and Jesus' travels in Mark, in color and as blank maps to fill in.</li>
+<li><b>Time-order reading pages</b>Pages from different books of the Bible, mixed together in the order the story happened. <span class="soon">These come in a later email.</span></li>
+</ul></div>
+<h2>Get your extras</h2>
+<div class="card">
+<!-- Signup goes to the Google Apps Script web app (apps-script/Code.gs). It checks the answer, then adds the reader to MailerLite. -->
+<form class="ml-form" action="#APPS-SCRIPT-URL" method="post" target="_top">
+<p class="retry" id="retry" hidden>That word didn't match. Here's a different line to try.</p>
+<label for="fn">First name</label><input id="fn" name="name" autocomplete="given-name" required>
+<label for="em">Email</label><input id="em" name="email" type="email" autocomplete="email" required>
+<label for="bw" id="qlabel">Turn to the &ldquo;Their World&rdquo; pages near the front of your book. Find the line that starts with &ldquo;Who was in charge.&rdquo; What is the last word on that line?</label>
+<input id="bw" name="answer" autocomplete="off" required>
+<p class="hint">The question changes each time, and each edition breaks its lines differently. This is how we know the extras go to people who own this book. Copy the word exactly as printed.</p>
+<input type="hidden" name="edition" value="morningstar"><input type="hidden" name="book" value="18"><input type="hidden" name="q" id="qnum" value="10"><input type="text" name="website" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+<button type="submit">Send my extras</button>
+</form>
+<p class="small">We'll email you the extras for this book, then only news about new Pen in Hand books. No newsletter. You can unsubscribe any time.</p>
+</div>
+<p class="small">Nothing in your inbox after 15 minutes? Check your spam or promotions folder. Still nothing? <a href="../../note/">Write to me</a> and I'll send them myself.</p>
+<p class="small">The printed pages are for your personal use only. Please don't share them. Each person in your group should buy their own book.</p>
+<footer>Pen in Hand Bible &bull; Maplewing Press &bull; <a href="../../">peninhandbible.com</a><br>&copy; 2026 Tracy Kondracki. Scripture: Berean Standard Bible (public domain).</footer></div><script>
+(function(){var Q=[{"s": "How to use this book", "c": "The dots across every page"}, {"s": "How to use this book", "c": "Pick a passage."}, {"s": "How to use this book", "c": "4. Ask questions."}, {"s": "How to use this book", "c": "What do I need to know"}, {"s": "How to use this book", "c": "You don't have to"}, {"s": "How to use this book", "c": "Print a passage"}, {"s": "How to use this book", "c": "Print pages from different books"}, {"s": "How the text reached us", "c": "The New Testament."}, {"s": "About the Berean Standard Bible", "c": "On April 30, 2023,"}, {"s": "About the Berean Standard Bible", "c": "What this book changes."}, {"s": "Their World", "c": "Who was in charge."}, {"s": "Their World", "c": "Tax collectors worked for"}, {"s": "Their World", "c": "A woman's word."}];var i=Math.floor(Math.random()*Q.length);
+var l=document.getElementById('qlabel'),n=document.getElementById('qnum');if(!l||!n)return;
+l.innerHTML='Turn to the \u201c'+Q[i].s+'\u201d pages near the front of your book. Find the line that starts with \u201c'+Q[i].c+'\u201d What is the last word on that line?';n.value=i;
+if(/[?&]retry=1/.test(location.search))document.getElementById('retry').hidden=false;})();
+</script></body></html>
