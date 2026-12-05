@@ -15,3 +15,8 @@ button,.btn{display:inline-block;margin-top:16px;font:inherit;font-weight:600;ba
 .small{font-size:14px;color:var(--muted)}a{color:var(--accent)}
 table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
 .tw{overflow-x:auto}footer{margin-top:40px;font-size:13px;color:var(--muted);text-align:center}.retry{background:#fdf0e6;border:1px solid #e2b48c;border-radius:6px;padding:10px 12px;margin:0 0 12px}
+.wrap.wide{max-width:1060px}
+.split{display:grid;gap:8px 32px;grid-template-columns:1fr;grid-template-areas:"get" "what"}
+.split .get{grid-area:get}.split .what{grid-area:what}
+.split h2{margin-top:14px}
+@media (min-width:860px){.split{grid-template-columns:1fr 1fr;grid-template-areas:"what get"}.split .get{position:sticky;top:16px;align-self:start}}
