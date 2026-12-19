@@ -20,3 +20,13 @@ table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-bottom:1px
 .split .get{grid-area:get}.split .what{grid-area:what}
 .split h2{margin-top:14px}
 @media (min-width:860px){.split{grid-template-columns:1fr 1fr;grid-template-areas:"what get"}.split .get{position:sticky;top:16px;align-self:start}}
+nav.top{background:var(--accent);color:#fff;padding:10px 16px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;justify-content:center}
+nav.top a{color:#fff;text-decoration:none;font-size:15px}nav.top a:hover{text-decoration:underline}
+nav.top .brand{font-family:Cinzel,Georgia,serif;font-weight:700;letter-spacing:.04em}
+nav.top .links{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center}
+.tiles{display:grid;gap:12px;grid-template-columns:1fr;margin:22px 0}
+@media (min-width:640px){.tiles{grid-template-columns:repeat(3,1fr)}}
+.tile{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--fg);text-decoration:none;font-size:15px}
+.tile b{display:block;font-family:Cinzel,Georgia,serif;color:var(--accent);font-size:17px;margin-bottom:4px}.tile:hover{border-color:var(--accent)}
+ol.steps li{margin-bottom:10px}blockquote{margin:12px 0;padding:8px 16px;border-left:3px solid var(--line);font-style:italic}
+.jump{font-size:15px}.card .btns .btn{margin-top:10px}
